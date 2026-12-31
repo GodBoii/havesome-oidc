@@ -34,3 +34,15 @@ landscape page.
 ## Learning targets
 
 OAuth 2.0 RFC 6749, PKCE RFC 7636, Authorization Server Metadata RFC 8414, JWT RFC 7519, OpenID Connect Core 1.0, and OAuth 2.0 Security Best Current Practice RFC 9700.
+
+## Releases
+
+Publish a GitHub release with generated release notes:
+
+```sh
+gh release create <tag> --generate-notes
+```
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=Havesomecode/havesome-oidc)](https://github.com/Havesomecode/havesome-oidc/graphs/contributors)
